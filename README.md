@@ -1,4 +1,4 @@
-# HUL sales performance dashboard
+# HUL Sales Performance Dashboard | Tableau & SQL
 
 **Tableau Desktop · Tableau Prep · SQL · Excel**
 
